@@ -1,7 +1,18 @@
 {
-  "compilerOptions": {
-    "paths": {
-      "@/*": ["./src/*"]
+    "compilerOptions": {
+        "paths": {
+            "@/*": ["./src/*"],
+            "@components/*": ["./src/components/*"]
+        }
     }
-  }
 }
+
+// alias стартовый для импорта файлов из папки src,
+// например:
+// import Button from '@/components/Button.vue'
+// вместо import Button from '../components/Button.vue'
+// @ - это алиас для папки src(например), который позволяет
+// упростить пути при импорте файлов в проекте.
+//
+// at compontents sourse - "@components/*"
+// как прочитат.
